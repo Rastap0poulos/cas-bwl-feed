@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CAS Betriebswirtschaft – Kalenderfeed</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #edf4f2;
+      --card: #fdfdfb;
+      --text: #102a24;
+      --muted: #587069;
+      --line: #c9d6d1;
+      --accent: #0d8f6f;
+      --accent-dark: #07604b;
+      --signal: #ffb703;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Space Grotesk', sans-serif;
+      background: linear-gradient(180deg, #edf4f2 0%, #dfece8 100%);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .grid {
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(16,42,36,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(16,42,36,0.04) 1px, transparent 1px);
+      background-size: 32px 32px;
+      pointer-events: none;
+    }
+
+    .wrap {
+      width: min(1080px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 72px 0 60px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.55);
+      backdrop-filter: blur(12px);
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .pulse {
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      background: var(--accent);
+      box-shadow: 0 0 0 0 rgba(13,143,111,0.4);
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(13,143,111,0.45); }
+      70% { box-shadow: 0 0 0 14px rgba(13,143,111,0); }
+      100% { box-shadow: 0 0 0 0 rgba(13,143,111,0); }
+    }
+
+    h1 {
+      font-size: clamp(3rem, 8vw, 6.5rem);
+      line-height: 0.92;
+      margin: 22px 0;
+      letter-spacing: -0.06em;
+    }
+
+    .hero p {
+      font-size: 1.08rem;
+      line-height: 1.7;
+      color: var(--muted);
+      max-width: 620px;
+    }
+
+    .panel {
+      background: rgba(255,255,255,0.72);
+      border: 1px solid rgba(255,255,255,0.9);
+      border-radius: 28px;
+      padding: 28px;
+      backdrop-filter: blur(18px);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .panel::before {
+      content: "";
+      position: absolute;
+      inset: auto -30px -30px auto;
+      width: 140px;
+      height: 140px;
+      background: radial-gradient(circle, rgba(255,183,3,0.3), transparent 70%);
+    }
+
+    .mono {
+      font-family: 'IBM Plex Mono', monospace;
+    }
+
+    .feed {
+      margin-top: 18px;
+      background: #0f201c;
+      color: #d7f8ef;
+      border-radius: 18px;
+      padding: 18px;
+      font-size: 0.92rem;
+      word-break: break-all;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 22px;
+    }
+
+    button, .linkbtn {
+      border: none;
+      border-radius: 14px;
+      padding: 14px 18px;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: 0.2s ease;
+      font-family: inherit;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .primary {
+      background: var(--accent);
+      color: white;
+    }
+
+    .primary:hover {
+      background: var(--accent-dark);
+      transform: translateY(-1px);
+    }
+
+    .secondary {
+      background: transparent;
+      border: 1px solid var(--line);
+      color: var(--text);
+    }
+
+    .secondary:hover {
+      background: rgba(255,255,255,0.7);
+    }
+
+    .section {
+      margin-top: 90px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.75);
+      border-radius: 22px;
+      border: 1px solid rgba(255,255,255,0.9);
+      padding: 24px;
+      backdrop-filter: blur(12px);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      margin-bottom: 12px;
+      font-size: 1rem;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.6;
+      font-size: 0.95rem;
+    }
+
+    .timeline {
+      margin-top: 90px;
+      padding: 34px;
+      border-radius: 30px;
+      background: #102a24;
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 280px;
+      height: 100%;
+      background: linear-gradient(180deg, rgba(255,183,3,0.22), transparent);
+      transform: skewX(-18deg) translateX(120px);
+    }
+
+    .timeline h2 {
+      font-size: 2rem;
+      margin-top: 0;
+    }
+
+    .timeline-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 30px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .slot {
+      border-top: 1px solid rgba(255,255,255,0.25);
+      padding-top: 14px;
+    }
+
+    .slot strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 1.1rem;
+    }
+
+    .slot span {
+      color: rgba(255,255,255,0.75);
+      line-height: 1.6;
+      font-size: 0.92rem;
+    }
+
+    footer {
+      margin-top: 70px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 900px) {
+      .hero,
+      .section,
+      .timeline-grid {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 4rem;
+      }
+
+      .wrap {
+        padding-top: 42px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="grid"></div>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <div class="eyebrow">
+          <span class="pulse"></span>
+          Kalenderfeed aktiv
+        </div>
+
+        <h1>CAS BWL<br>Entrepreneurship</h1>
+
+        <p>
+          Dein Stundenplan als abonnierbarer Kalenderfeed. Geeignet für Apple Kalender, Outlook, Google Kalender und mobile Geräte. Änderungen an der ICS-Datei werden nach der Veröffentlichung automatisch synchronisiert.
+        </p>
+
+        <div class="actions">
+          <button class="primary" onclick="downloadICS()">ICS herunterladen</button>
+          <button class="secondary" onclick="copyFeed()">Feed-Link kopieren</button>
+        </div>
+      </div>
+
+      <aside class="panel">
+        <div class="mono" style="font-size:0.8rem;color:#587069;text-transform:uppercase;letter-spacing:0.08em;">Kalenderfeed</div>
+        <div class="feed mono" id="feedUrl">
+          webcal://deine-domain.ch/CAS_Betriebswirtschaft_Entrepreneurship.ics
+        </div>
+
+        <p style="margin-top:20px;color:#587069;line-height:1.7;">
+          Lade diese Seite zusammen mit der ICS-Datei auf eine Webseite oder in einen Cloudspeicher hoch. Danach kannst du den Kalender mit einem einzigen Link abonnieren.
+        </p>
+      </aside>
+    </section>
+
+    <section class="section">
+      <article class="card">
+        <h3>Apple Kalender</h3>
+        <p>
+          Datei → Neues Kalenderabonnement → Webcal-Link einfügen.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Google Kalender</h3>
+        <p>
+          Weitere Kalender → Per URL → Feed-Link einfügen.
+        </p>
+      </article>
+
+      <article class="card">
+        <h3>Outlook</h3>
+        <p>
+          Kalender hinzufügen → Aus dem Internet → ICS-Feed abonnieren.
+        </p>
+      </article>
+    </section>
+
+    <section class="timeline">
+      <h2>Wichtige Meilensteine</h2>
+
+      <div class="timeline-grid">
+        <div class="slot">
+          <strong>Januar 2027</strong>
+          <span>Studienstart, Marketing, Personalmanagement und Finanzen.</span>
+        </div>
+
+        <div class="slot">
+          <strong>März 2027</strong>
+          <span>Organisation, Strategie und erste Leistungsnachweise.</span>
+        </div>
+
+        <div class="slot">
+          <strong>April 2027</strong>
+          <span>Entrepreneurship, Nachhaltigkeit und Projektmanagement.</span>
+        </div>
+
+        <div class="slot">
+          <strong>Juli 2027</strong>
+          <span>Zertifikatsübergabe und Abschluss des CAS.</span>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      Erstellt für deinen CAS Betriebswirtschaft – Vertiefung Entrepreneurship.
+    </footer>
+  </main>
+
+  <script>
+    const icsContent = `BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AxpoGPT//CAS BWL//DE
+BEGIN:VEVENT
+SUMMARY:CAS Betriebswirtschaft - Entrepreneurship Teil 1
+DTSTART:20270414T154500Z
+DTEND:20270414T190500Z
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CAS Betriebswirtschaft - Entrepreneurship Teil 3
+DTSTART:20270430T063000Z
+DTEND:20270430T144500Z
+END:VEVENT
+END:VCALENDAR`;
+
+    function downloadICS() {
+      const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(blob);
+      link.download = 'CAS_Betriebswirtschaft_Entrepreneurship.ics';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+    }
+
+    function copyFeed() {
+      const text = document.getElementById('feedUrl').innerText;
+      navigator.clipboard.writeText(text);
+
+      const btn = event.target;
+      const old = btn.innerText;
+      btn.innerText = 'Link kopiert';
+
+      setTimeout(() => {
+        btn.innerText = old;
+      }, 1800);
+    }
+  </script>
+</body>
+</html>
