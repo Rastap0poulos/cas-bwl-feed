@@ -1,0 +1,978 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AxpoGPT//CAS BWT 2701//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CAS BWT 2701 - Finanzen und Nachhaltigkeit
+X-WR-TIMEZONE:Europe/Zurich
+BEGIN:VEVENT
+UID:e3ff818bf966e6a9c5b16c8a8974@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Einführung Studium & Modul I\, Lernmethodik 1/1 / B
+ etriebswirtschaft und Management 1/3
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Jan Schlüchter\nUnterrichtsform laut Stundenplan: 
+ Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270108T073000Z
+DTEND:20270108T113000Z
+TRANSP:OPAQUE
+LOCATION:Seminarhotel Wilerbad Sarnen
+END:VEVENT
+BEGIN:VEVENT
+UID:1672409f6e2002342e2f99977dc7@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Planspiel
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Jan Schlüchter\nUnterrichtsform laut Stundenplan: 
+ Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270108T123000Z
+DTEND:20270108T164500Z
+TRANSP:OPAQUE
+LOCATION:Seminarhotel Wilerbad Sarnen
+END:VEVENT
+BEGIN:VEVENT
+UID:494e18b1cb6bb99e8850b264b7bf@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Problemlösungs- und Entscheidungsmethodik PEM I 1/2
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Julien Nussbaum\nUnterrichtsform laut Stundenplan: 
+ Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270109T073000Z
+DTEND:20270109T110000Z
+TRANSP:OPAQUE
+LOCATION:Seminarhotel Wilerbad Sarnen
+END:VEVENT
+BEGIN:VEVENT
+UID:5f2aceaeaa9fe658562ec5e24a99@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Problemlösungs- und Entscheidungsmethodik PEM I 2/2
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Julien Nussbaum\nUnterrichtsform laut Stundenplan: 
+ Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270109T123000Z
+DTEND:20270109T135000Z
+TRANSP:OPAQUE
+LOCATION:Seminarhotel Wilerbad Sarnen
+END:VEVENT
+BEGIN:VEVENT
+UID:6b041e6f73475784ed2f4a95875b@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Personalmanagement 1/4
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Anja Feierabend\nUnterrichtsform laut Stundenplan: 
+ Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270115T073000Z
+DTEND:20270115T110000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:dbe170315f20681f523122df7ee4@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Personalmanagement 2/4
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Anja Feierabend\nUnterrichtsform laut Stundenplan: 
+ Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270115T120000Z
+DTEND:20270115T153000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4c62500e30719a02f415d8d0b31a@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Grundlagen Marketing 1/4
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Christina Reh Anja Janoschka\nUnterrichtsform laut 
+ Stundenplan: Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270116T073000Z
+DTEND:20270116T110000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ac3814d8271b4388576e2e9f418f@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Betriebswirtschaft und Management 2/3
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Jan Schlüchter\nUnterrichtsform laut Stundenplan: 
+ Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270116T120000Z
+DTEND:20270116T153000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ec897091aac27df11906dc571e79@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Einführung Generative KI nutzen (findet Online stat
+ t\, optional)
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Jan Schlüchter Céline Solenthaler\nUnterrichtsfor
+ m laut Stundenplan: Online
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270119T164500Z
+DTEND:20270119T190000Z
+TRANSP:OPAQUE
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:f1e43b9b6d9985c824fe8241436b@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Personalmanagement 3/4
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Anna Sender\nUnterrichtsform laut Stundenplan: Prä
+ senz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270122T073000Z
+DTEND:20270122T110000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2235ac5bd85266afbc463e9d868f@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Grundlagen Finanzen 1/3
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Philipp Lütolf\nUnterrichtsform laut Stundenplan: 
+ Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270122T120000Z
+DTEND:20270122T153000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:cebfa50ad10bba1d4ddbf60030a9@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Betriebswirtschaft Management 3/3
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Jan Schlüchter\nUnterrichtsform laut Stundenplan: 
+ Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270123T073000Z
+DTEND:20270123T110000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b31481351a43dc31c639fbabba6a@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Grundlagen Marketing 2/4
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Christina Reh Anja Janoschka\nUnterrichtsform laut 
+ Stundenplan: Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270123T120000Z
+DTEND:20270123T153000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:fe5bbb7eca53d4601829916b125f@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - LN Leistungsnachweis BWL 30' und PEM I 30'
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Jan Schlüchter\nUnterrichtsform laut Stundenplan: 
+ Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270129T083000Z
+DTEND:20270129T093000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e678b18364ed1992dc6a26bb93b6@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Einführung Modul II
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Jan Schlüchter\nUnterrichtsform laut Stundenplan: 
+ Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270129T100000Z
+DTEND:20270129T104500Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:90c17273d942722f3b8539d40544@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Strategisches Management 1/4
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Jan Schlüchter\nUnterrichtsform laut Stundenplan: 
+ Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270129T120000Z
+DTEND:20270129T153000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:087a1aaee9bc3ddc21c576957cc1@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Grundlagen Finanzen 2/3
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Philipp Lütolf\nUnterrichtsform laut Stundenplan: 
+ Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270219T073000Z
+DTEND:20270219T110000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c21a1a42081e200d2a4eb356646b@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Personalmanagement 4/4
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Anna Sender\nUnterrichtsform laut Stundenplan: Prä
+ senz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270219T120000Z
+DTEND:20270219T153000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:5aaed5821447d4fdbd9ddde91a84@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Grundlagen Marketing 3/4
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Christina Reh Anja Janoschka\nUnterrichtsform laut 
+ Stundenplan: Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270220T073000Z
+DTEND:20270220T110000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a0643429f1d7e4d1018f4b685be7@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Grundlagen Finanzen 3/3
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Philipp Lütolf\nUnterrichtsform laut Stundenplan: 
+ Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270220T120000Z
+DTEND:20270220T153000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:87096daca6a50b5d8a89d501d0f4@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Personalmanagement 40'\, Leistungsnachweis Finanzen 
+ 30'
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Jan Schlüchter\nUnterrichtsform laut Stundenplan: 
+ Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270226T073000Z
+DTEND:20270226T090000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:452c000e79a18c0f7f968b216efd@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Einführung Modul III
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Jan Schlüchter\nUnterrichtsform laut Stundenplan: 
+ Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270226T093000Z
+DTEND:20270226T094500Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:dc5f8f7388c0470edc0f2348843a@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Themenbesprechung (vor Ort)
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Pierre Yves Kocher / Jan Schlüchter\nUnterrichtsfo
+ rm laut Stundenplan: Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270226T094500Z
+DTEND:20270226T110000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab076ff552e4305153fcef894c2@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Strategisches Management 2/4
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Jan Schlüchter\nUnterrichtsform laut Stundenplan: 
+ Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270226T120000Z
+DTEND:20270226T153000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6909d1b6079290a66266cd87f71a@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Prozessmanagement 1/4
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: David Griesbach\nUnterrichtsform laut Stundenplan: 
+ Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270227T073000Z
+DTEND:20270227T110000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:9f751d19f11a21376d5b0601f399@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Prozessmanagement 2/4
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: David Griesbach\nUnterrichtsform laut Stundenplan: 
+ Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270227T120000Z
+DTEND:20270227T153000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:123a21008ac1e8cedab52cea3ffa@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Organisation 1/3
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Nicole Stuber-Berries\nUnterrichtsform laut Stunden
+ plan: Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270305T073000Z
+DTEND:20270305T110000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:431e7c3953c96fc1c79c1fb49b03@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Prozessmanagement 3/4
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: David Griesbach\nUnterrichtsform laut Stundenplan: 
+ Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270305T120000Z
+DTEND:20270305T153000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1b33d64ab060a23b8573581e5b4e@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Grundlagen Marketing 4/4
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Christina Reh Anja Janoschka\nUnterrichtsform laut 
+ Stundenplan: Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270306T073000Z
+DTEND:20270306T110000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:2ac3c8d9341838124468a6d7258e@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Kreativität und Innovation
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Pierre Yves Kocher\nUnterrichtsform laut Stundenpla
+ n: Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270306T120000Z
+DTEND:20270306T153000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c3db226d2866936dce63e50813da@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Prozessmanagement 4/4
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: David Griesbach\nUnterrichtsform laut Stundenplan: 
+ Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270312T073000Z
+DTEND:20270312T110000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4067fd82faca23e14a7f9650c896@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Organisation 2/3
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Nicole Stuber-Berries\nUnterrichtsform laut Stunden
+ plan: Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270312T120000Z
+DTEND:20270312T153000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:aaacd3c9833c57d42d1f8dbd1f7b@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Strategisches Management 3/4
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Jan Schlüchter\nUnterrichtsform laut Stundenplan: 
+ Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270313T073000Z
+DTEND:20270313T110000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:12fc8e94b54891feee520926ed07@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Strategisches Management 4/4
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Jan Schlüchter\nUnterrichtsform laut Stundenplan: 
+ Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270313T120000Z
+DTEND:20270313T153000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:8b8057a4ac53049103ddae1fd9bd@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Ablage Kurzbeschrieb inkl. Problemstellung auf ILIAS
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bf293d10bd659a50046c1d9816d4@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Leistungsnachweis Prozessmgmt. 45'
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Nicole Stuber-Berries\nUnterrichtsform laut Stunden
+ plan: Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270319T073000Z
+DTEND:20270319T081500Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:3c8e8612f7ce708d08af7d255d6f@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Organisation 3/3 inkl. Leistungsnachweis (Gruppenpr
+ äsentation)
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Basismodule / allgeme
+ ine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vo
+ rbehalten.\nDozent/in: Nicole Stuber-Berries\nUnterrichtsform laut Stunden
+ plan: Präsenz
+CATEGORIES:Basismodule / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270319T083000Z
+DTEND:20270319T120000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:98a78c01ecd4448b35fa8c392166@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Finanz-& Kostenmanagement & Controlling 1/10
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Finanz und Controllin
+ g.\nQuelle: Stundenplan vom 24.11.2026\, Seite 1. Aenderungen vorbehalten.
+ \nDozent/in: Philipp Lütolf\nUnterrichtsform laut Stundenplan: Präsenz
+CATEGORIES:Finanz und Controlling
+STATUS:CONFIRMED
+DTSTART:20270322T164500Z
+DTEND:20270322T200500Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0445fe97e37bd1a27399869ad691@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Geschichte und Konzept der Nachhaltigkeit
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Nachhaltigkeitsmanage
+ ment.\nQuelle: Stundenplan vom 24.11.2026\, Seite 2. Aenderungen vorbehalt
+ en.\nDozent/in: Julien Nussbaum\nUnterrichtsform laut Stundenplan: Präsen
+ z
+CATEGORIES:Nachhaltigkeitsmanagement
+STATUS:CONFIRMED
+DTSTART:20270322T164500Z
+DTEND:20270322T200500Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7c09d11c726b624e24534e8cce09@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Finanz-& Kostenmanagement & Controlling 2/10
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Finanz und Controllin
+ g.\nQuelle: Stundenplan vom 24.11.2026\, Seite 2. Aenderungen vorbehalten.
+ \nDozent/in: Philipp Lütolf\nUnterrichtsform laut Stundenplan: Präsenz
+CATEGORIES:Finanz und Controlling
+STATUS:CONFIRMED
+DTSTART:20270324T164500Z
+DTEND:20270324T200500Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:ddef1a74de9335abe8bfa97e9797@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Menschenrechte und Wirtschaft
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Nachhaltigkeitsmanage
+ ment.\nQuelle: Stundenplan vom 24.11.2026\, Seite 2. Aenderungen vorbehalt
+ en.\nDozent/in: Elke Kellner\nUnterrichtsform laut Stundenplan: Präsenz
+CATEGORIES:Nachhaltigkeitsmanagement
+STATUS:CONFIRMED
+DTSTART:20270324T164500Z
+DTEND:20270324T200500Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f678f8a5b15b5ec3c0ae2a21319d@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Definitive Projekteingabe auf ILIAS
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Abschlussarbeit / Abg
+ aben.\nQuelle: Stundenplan vom 24.11.2026\, Seite 2. Aenderungen vorbehalt
+ en.\nACHTUNG: Im PDF steht 25.03.26. Aufgrund des Kursjahrs und des angege
+ benen Wochentags Donnerstag vorlaeufig als 25.03.2027 erfasst. Bitte bei d
+ er Kursleitung bestaetigen.
+CATEGORIES:Abschlussarbeit / Abgaben
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2fb9bdd8f8a3fef29310181da2f8@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Abgabe Transferbericht Marketing
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Abschlussarbeit / Abg
+ aben.\nQuelle: Stundenplan vom 24.11.2026\, Seite 2. Aenderungen vorbehalt
+ en.
+CATEGORIES:Abschlussarbeit / Abgaben
+STATUS:CONFIRMED
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6ad3757be6025d9775d035e52ddb@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Abgabe Transferbericht Strategisches Management
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Abschlussarbeit / Abg
+ aben.\nQuelle: Stundenplan vom 24.11.2026\, Seite 2. Aenderungen vorbehalt
+ en.
+CATEGORIES:Abschlussarbeit / Abgaben
+STATUS:CONFIRMED
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:31f766fda3320a4d4235abe847dc@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Resiliente Organisation und Mitarbeitende
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Nachhaltigkeitsmanage
+ ment.\nQuelle: Stundenplan vom 24.11.2026\, Seite 2. Aenderungen vorbehalt
+ en.\nDozent/in: Pierre-Yves Kocher\nUnterrichtsform laut Stundenplan: Prä
+ senz
+CATEGORIES:Nachhaltigkeitsmanagement
+STATUS:CONFIRMED
+DTSTART:20270412T154500Z
+DTEND:20270412T190500Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:7b4a845b97682718f779dbf28f4f@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Finanz-& Kostenmanagement & Controlling 3/10
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Finanz und Controllin
+ g.\nQuelle: Stundenplan vom 24.11.2026\, Seite 2. Aenderungen vorbehalten.
+ \nDozent/in: Philipp Lütolf\nUnterrichtsform laut Stundenplan: Präsenz
+CATEGORIES:Finanz und Controlling
+STATUS:CONFIRMED
+DTSTART:20270414T154500Z
+DTEND:20270414T190500Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1b3cc83ef524d42d7441c72fc110@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Finanz-& Kostenmanagement & Controlling 4/10
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Finanz und Controllin
+ g.\nQuelle: Stundenplan vom 24.11.2026\, Seite 2. Aenderungen vorbehalten.
+ \nDozent/in: Max Monauni\nUnterrichtsform laut Stundenplan: Präsenz
+CATEGORIES:Finanz und Controlling
+STATUS:CONFIRMED
+DTSTART:20270416T063000Z
+DTEND:20270416T144500Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1f27a11e86a3c9ab915ee7eff375@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Finanz-& Kostenmanagement & Controlling 5/10
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Finanz und Controllin
+ g.\nQuelle: Stundenplan vom 24.11.2026\, Seite 2. Aenderungen vorbehalten.
+ \nDozent/in: Max Monauni\nUnterrichtsform laut Stundenplan: Präsenz
+CATEGORIES:Finanz und Controlling
+STATUS:CONFIRMED
+DTSTART:20270417T063000Z
+DTEND:20270417T144500Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:547fcdd16e7753616bb8aefeeb1a@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Compliance & Governace
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Nachhaltigkeitsmanage
+ ment.\nQuelle: Stundenplan vom 24.11.2026\, Seite 2. Aenderungen vorbehalt
+ en.\nDozent/in: Timo Heroth\nUnterrichtsform laut Stundenplan: Präsenz
+CATEGORIES:Nachhaltigkeitsmanagement
+STATUS:CONFIRMED
+DTSTART:20270419T154500Z
+DTEND:20270419T190500Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:375759d4549c3f82a31d76a49f0e@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Finanz-& Kostenmanagement & Controlling 6/10
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Finanz und Controllin
+ g.\nQuelle: Stundenplan vom 24.11.2026\, Seite 2. Aenderungen vorbehalten.
+ \nDozent/in: Philipp Lütolf\nUnterrichtsform laut Stundenplan: Präsenz
+CATEGORIES:Finanz und Controlling
+STATUS:CONFIRMED
+DTSTART:20270421T154500Z
+DTEND:20270421T190500Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a209068eac279a9e4f4bc5980bde@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Finanz-& Kostenmanagement & Controlling 7/10
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Finanz und Controllin
+ g.\nQuelle: Stundenplan vom 24.11.2026\, Seite 2. Aenderungen vorbehalten.
+ \nDozent/in: Max Monauni\nUnterrichtsform laut Stundenplan: Präsenz
+CATEGORIES:Finanz und Controlling
+STATUS:CONFIRMED
+DTSTART:20270423T063000Z
+DTEND:20270423T144500Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:0dcb9e0bdcf19e2b639632c87266@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Simulation Nachhaltiges Management
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Nachhaltigkeitsmanage
+ ment.\nQuelle: Stundenplan vom 24.11.2026\, Seite 2. Aenderungen vorbehalt
+ en.\nDozent/in: Markus Ulrich / Julien Nussbaum\nUnterrichtsform laut Stun
+ denplan: Präsenz
+CATEGORIES:Nachhaltigkeitsmanagement
+STATUS:CONFIRMED
+DTSTART:20270423T063000Z
+DTEND:20270423T144500Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:f7bcbefe68432bad8804f0713c1d@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Finanz-& Kostenmanagement & Controlling 8/10
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Finanz und Controllin
+ g.\nQuelle: Stundenplan vom 24.11.2026\, Seite 2. Aenderungen vorbehalten.
+ \nDozent/in: Max Monauni\nUnterrichtsform laut Stundenplan: Präsenz
+CATEGORIES:Finanz und Controlling
+STATUS:CONFIRMED
+DTSTART:20270424T063000Z
+DTEND:20270424T144500Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a21ef551aea37ef271a54eac6ac7@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Simulation Nachhaltiges Management
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Nachhaltigkeitsmanage
+ ment.\nQuelle: Stundenplan vom 24.11.2026\, Seite 2. Aenderungen vorbehalt
+ en.\nDozent/in: Markus Ulrich / Julien Nussbaum\nUnterrichtsform laut Stun
+ denplan: Präsenz
+CATEGORIES:Nachhaltigkeitsmanagement
+STATUS:CONFIRMED
+DTSTART:20270424T063000Z
+DTEND:20270424T150000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:4abb173f2d3740ae41542d4b2ed8@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Finanz-& Kostenmanagement & Controlling 9/10
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Finanz und Controllin
+ g.\nQuelle: Stundenplan vom 24.11.2026\, Seite 2. Aenderungen vorbehalten.
+ \nDozent/in: Philipp Lütolf\nUnterrichtsform laut Stundenplan: Präsenz
+CATEGORIES:Finanz und Controlling
+STATUS:CONFIRMED
+DTSTART:20270428T154500Z
+DTEND:20270428T190500Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:05a95123a2cedf2119dc914e8c31@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Grenzen des Oekosystems: Planetary Bounderies & Klim
+ awandel
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Nachhaltigkeitsmanage
+ ment.\nQuelle: Stundenplan vom 24.11.2026\, Seite 2. Aenderungen vorbehalt
+ en.\nDozent/in: Elke Kellner\nUnterrichtsform laut Stundenplan: Präsenz
+CATEGORIES:Nachhaltigkeitsmanagement
+STATUS:CONFIRMED
+DTSTART:20270430T063000Z
+DTEND:20270430T100000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e9d0ac9625707ac8db52bd75a842@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Effizienz und Suffizienz: Energie- und Ressourcenman
+ agement\, Kreislaufwirtschaft
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Nachhaltigkeitsmanage
+ ment.\nQuelle: Stundenplan vom 24.11.2026\, Seite 2. Aenderungen vorbehalt
+ en.\nDozent/in: Elke Kellner\nUnterrichtsform laut Stundenplan: Präsenz
+CATEGORIES:Nachhaltigkeitsmanagement
+STATUS:CONFIRMED
+DTSTART:20270430T111500Z
+DTEND:20270430T144500Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c686772701a3f2521aa1b4d90ce0@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Ethik: Werte und Umgang mit Widersprüchen und Dilem
+ mata
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Nachhaltigkeitsmanage
+ ment.\nQuelle: Stundenplan vom 24.11.2026\, Seite 3. Aenderungen vorbehalt
+ en.\nDozent/in: Elke Kellner\nUnterrichtsform laut Stundenplan: Präsenz
+CATEGORIES:Nachhaltigkeitsmanagement
+STATUS:CONFIRMED
+DTSTART:20270503T154500Z
+DTEND:20270503T190500Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e4cf206b1054bb985657fe3a9066@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Finanz-& Kostenmanagement & Controlling 10/10
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Finanz und Controllin
+ g.\nQuelle: Stundenplan vom 24.11.2026\, Seite 3. Aenderungen vorbehalten.
+ \nDozent/in: Philipp Lütolf\nUnterrichtsform laut Stundenplan: Präsenz
+CATEGORIES:Finanz und Controlling
+STATUS:CONFIRMED
+DTSTART:20270503T154500Z
+DTEND:20270503T190500Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:b71f7fac044e62f663d00e343fc4@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Zwischenbesprechung (findet Online statt)
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Abschlussarbeit / all
+ gemeine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 3. Aenderunge
+ n vorbehalten.\nDozent/in: Pierre-Yves Kocher / Julien Nussbaum\nIndividue
+ lles Zeitfenster noch nicht angegeben. Als unverbindliche ganztagige Erinn
+ erung erfasst\, nicht als ganztagiger Unterricht.
+CATEGORIES:Abschlussarbeit / allgemeine Termine
+STATUS:TENTATIVE
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+TRANSP:TRANSPARENT
+LOCATION:Online
+END:VEVENT
+BEGIN:VEVENT
+UID:d9fc5489781021a6b211b8e0f222@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - LN Kostenmanagement & Controlling (findet vor Ort on
+ line statt)
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Finanz und Controllin
+ g.\nQuelle: Stundenplan vom 24.11.2026\, Seite 3. Aenderungen vorbehalten.
+ \nDozent/in: nn\nLeistungsnachweis findet vor Ort online statt\; kein rein
+ er Fernunterricht.
+CATEGORIES:Finanz und Controlling
+STATUS:CONFIRMED
+DTSTART:20270519T154500Z
+DTEND:20270519T174500Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c4ea32e4a798385c70bb2e06e5b6@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Alternative Wirtschaftskonzepte
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Nachhaltigkeitsmanage
+ ment.\nQuelle: Stundenplan vom 24.11.2026\, Seite 3. Aenderungen vorbehalt
+ en.\nDozent/in: Ralf Nacke\nUnterrichtsform laut Stundenplan: Präsenz
+CATEGORIES:Nachhaltigkeitsmanagement
+STATUS:CONFIRMED
+DTSTART:20270604T063000Z
+DTEND:20270604T144500Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:366ba9bf4bfb01c6bab43681f7ae@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Abgabe Projekt-/Abschlussarbeit für Teilnehmende
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Abschlussarbeit / all
+ gemeine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 3. Aenderunge
+ n vorbehalten.
+CATEGORIES:Abschlussarbeit / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ee8e472485a6041edbfa14290630@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Präsentation Abschlussarbeit (vor Ort)
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Abschlussarbeit / all
+ gemeine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 3. Aenderunge
+ n vorbehalten.\nDozent/in: Pierre-Yves Kocher / Julien Nussbaum
+CATEGORIES:Abschlussarbeit / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART:20270614T110000Z
+DTEND:20270614T150000Z
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e0bf5f4d4aea37e0a72d5fbadf46@cas-bwt2701.axpogpt
+DTSTAMP:20261218T093042Z
+SEQUENCE:1
+SUMMARY:CAS BWT 2701 - Zertifikatsübergabe CAS Betriebswirtschaft
+DESCRIPTION:CAS Betriebswirtschaft BWT 2701. Bereich: Abschlussarbeit / all
+ gemeine Termine.\nQuelle: Stundenplan vom 24.11.2026\, Seite 3. Aenderunge
+ n vorbehalten.\nUhrzeit im Stundenplan nicht angegeben\; ganztagige Erinne
+ rung\, keine angenommene Veranstaltungsdauer.
+CATEGORIES:Abschlussarbeit / allgemeine Termine
+STATUS:CONFIRMED
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
